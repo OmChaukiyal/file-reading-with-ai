@@ -1,0 +1,25 @@
+# Secrets / local env
+.env
+*.env
+!*.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vector store & data
+data/
+
+# Logs
+*.log
+*.log.err
+out.log
+server.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
